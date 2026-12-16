@@ -7,6 +7,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Tuan03/BT Thực hành" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tuan04/BTap ThucHanh" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tuan06/BTLAPTRINH" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan07/BTAP" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan09" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
